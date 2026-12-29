@@ -58,7 +58,7 @@ Plateforme web full-stack, en cours de développement.
 <img src="dist/github-jet.svg" width="100%" alt="Un jet survole mon vrai calendrier de contributions GitHub et vise mes journées les plus actives. Mis à jour chaque jour.">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanchiiiiiiiiiiiiiiiiiiiii&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=050816&title_color=22D3EE&text_color=E5E7EB&icon_color=7C3AED&custom_title=GitHub%20en%20bref" width="420" alt="Statistiques GitHub : étoiles, commits, pull requests et issues">
+  <img src="https://streak-stats.demolab.com?user=sanchiiiiiiiiiiiiiiiiiiiii&locale=fr&hide_border=true&border_radius=16&background=050816&ring=7C3AED&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=E5E7EB&sideNums=E5E7EB&sideLabels=94A3B8&dates=64748B&stroke=1E293B" width="560" alt="Série de contributions GitHub : total, série actuelle et plus longue série">
 </p>
 
 ## 🌍 Langues
