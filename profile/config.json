@@ -1,0 +1,51 @@
+{
+  "username": "sanchiiiiiiiiiiiiiiiiiiiii",
+  "shortName": "ANASS",
+  "fullName": "Anass Afifi",
+  "initials": "AA",
+  "role": "Développeur web full-stack junior",
+  "location": "Casablanca, Maroc",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": null
+  },
+  "about": [
+    { "message": "build: AFIFI DEV STUDIO, plateforme d'agence full-stack", "date": "en cours" },
+    { "message": "feat: 16 sites démo pour 8 secteurs, scènes 3D Three.js", "date": "2026" },
+    { "message": "test: plus de 15 suites de tests automatisés Playwright", "date": "2026" },
+    { "message": "feat: espace admin, espace client et API sécurisée PostgreSQL", "date": "2026" },
+    { "message": "init: diplôme OFPPT, développement digital Web Full Stack", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Python", "icon": "python" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Playwright", "icon": "playwright" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "AFIFI DEV STUDIO",
+      "link": "",
+      "description": "Plateforme d'agence : 16 sites démo en 3D, espaces admin et client, API sécurisée, FR / EN / AR.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "PostgreSQL", "Three.js"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/sanchiiiiiiiiiiiiiiiiiiiii", "handle": "sanchiiiiiiiiiiiiiiiiiiiii" },
+    { "label": "Email", "icon": "email", "url": "mailto:anasafifi7@gmail.com", "handle": "anasafifi7@gmail.com" }
+  ],
+  "excludeRepos": []
+}

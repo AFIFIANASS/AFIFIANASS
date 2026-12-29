@@ -1,15 +1,21 @@
 {
   "name": "anass-afifi-profile",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "GitHub profile README: animated terminal card and jet contribution heatmap",
+  "description": "GitHub profile README built from animated contribution-square SVG cards",
   "type": "module",
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "scripts": {
-    "generate": "node generate.mjs",
-    "preview": "node scripts/preview-test.mjs",
-    "card": "python scripts/build_card.py"
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.42.0",
+    "subset-font": "2.10.0"
   }
 }
