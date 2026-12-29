@@ -250,14 +250,39 @@ async function avatarLevels() {
   if (crop) img = img.extract({ left: crop.left, top: crop.top, width: crop.size, height: crop.size });
   const { data } = await img
     .resize(40, 40, { fit: "cover", position: crop ? "centre" : sharp.strategy.attention })
-    .greyscale()
+    .removeAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });
-  const lum = [...data];
-  const bg = lum.map((v) => v >= 226); // plain light background -> empty squares
-  const fg = lum.filter((_, i) => !bg[i]);
-  const lo = Math.min(...fg), hi = Math.max(...fg);
-  return lum.map((v, i) => (bg[i] ? null : (v - lo) / Math.max(1, hi - lo))); // 0 = darkest, 1 = brightest
+  const N = 40;
+  const lum = [], bgLike = [];
+  for (let i = 0; i < N * N; i++) {
+    const [r, g, b] = [data[i * 3], data[i * 3 + 1], data[i * 3 + 2]];
+    lum.push(0.299 * r + 0.587 * g + 0.114 * b);
+    // the backdrop is light and grey; skin is warmer, hair and clothes are darker
+    bgLike.push(lum[i] > 140 && Math.max(r, g, b) - Math.min(r, g, b) < 28);
+  }
+  // background = backdrop-like squares connected to the edge of the photo
+  const bg = Array(N * N).fill(false);
+  const queue = [];
+  for (let k = 0; k < N; k++) queue.push(k, (N - 1) * N + k, k * N, k * N + N - 1);
+  while (queue.length) {
+    const i = queue.pop();
+    if (bg[i] || !bgLike[i]) continue;
+    bg[i] = true;
+    const x = i % N, y = Math.floor(i / N);
+    if (x > 0) queue.push(i - 1);
+    if (x < N - 1) queue.push(i + 1);
+    if (y > 0) queue.push(i - N);
+    if (y < N - 1) queue.push(i + N);
+  }
+  // histogram-equalise the face so all 7 shades get used: 0 = darkest, 1 = brightest
+  const fg = lum.filter((_, i) => !bg[i]).sort((a, b) => a - b);
+  const rank = (v) => {
+    let lo = 0, hi = fg.length;
+    while (lo < hi) { const mid = (lo + hi) >> 1; if (fg[mid] < v) lo = mid + 1; else hi = mid; }
+    return lo / Math.max(1, fg.length - 1);
+  };
+  return lum.map((v, i) => (bg[i] ? null : Math.min(1, rank(v))));
 }
 const AVATAR = await avatarLevels();
 
