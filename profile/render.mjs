@@ -500,7 +500,7 @@ const plan = [
   { id: "stack", make: stackCard, alt: `Stack : ${config.stack.map((t) => t.name).join(", ")}` },
   { id: "stats", make: statsCard, alt: `Stats GitHub sur 12 mois${sampleNote(DATA.statsSample)} : ${s.commits} commits, ${s.pullRequests} PRs, ${s.issues} issues, ${s.stars} étoiles, ${s.repos} repos` },
   { id: "languages", make: languagesCard, alt: `Langages${sampleNote(DATA.languagesSample)} : ${langsNow.map((l) => `${l.name} ${l.pct} %`).join(", ")}` },
-  { id: "streak", make: streakCard, alt: `Contributions${sampleNote(DATA.calendarSample)} : ${DATA.calendar.total} sur 12 mois, plus longue série ${longestNow.len} jours` },
+  { id: "streak", make: streakCard, alt: `Contributions${sampleNote(DATA.calendarSample)} : ${DATA.calendar.total} sur 12 mois, plus longue série ${longestNow.len} jour${longestNow.len > 1 ? "s" : ""}` },
   { id: "projects", make: projectsHeading, alt: "Projets" },
   ...config.projects.slice(0, 4).map((proj, i) => ({
     id: `project-${i + 1}`, make: (p) => projectCard(p, proj), alt: `${proj.name} : ${proj.description}`, link: proj.link,
