@@ -1,5 +1,5 @@
 {
-  "username": "sanchiiiiiiiiiiiiiiiiiiiii",
+  "username": "AFIFIANASS",
   "shortName": "ANASS",
   "fullName": "Anass Afifi",
   "initials": "AA",
@@ -8,9 +8,9 @@
   "avatar": {
     "file": "avatar.jpg",
     "crop": {
-      "left": 150,
-      "top": 30,
-      "size": 720
+      "left": 0,
+      "top": 8,
+      "size": 325
     }
   },
   "about": [
@@ -118,8 +118,8 @@
     {
       "label": "GitHub",
       "icon": "github",
-      "url": "https://github.com/sanchiiiiiiiiiiiiiiiiiiiii",
-      "handle": "sanchiiiiiiiiiiiiiiiiiiiii"
+      "url": "https://github.com/AFIFIANASS",
+      "handle": "AFIFIANASS"
     },
     {
       "label": "Email",

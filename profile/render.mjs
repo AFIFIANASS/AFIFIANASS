@@ -23,14 +23,14 @@ const HALF = 630;
 
 const PALETTES = {
   light: {
-    bg: "#FBF3EC", border: "#EAD3CC", text: "#1E0B0C", muted: "#7A5E5A",
-    sq: ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-    accent: "#E1141A", glow: "#FFFFFF",
+    bg: "#F1F7F2", border: "#CFE3D4", text: "#0A1E10", muted: "#557560",
+    sq: ["#DDEDE1", "#B2DFBD", "#69C281", "#1E9E48", "#0B6B2B"],
+    accent: "#1E9E48", glow: "#FFFFFF",
   },
   dark: {
-    bg: "#140A0B", border: "#2E1A1C", text: "#FBF3EC", muted: "#A98F8B",
-    sq: ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-    accent: "#FF5A5E", glow: "#FFD9D6",
+    bg: "#09140C", border: "#1A2E20", text: "#EEF8F0", muted: "#8CA893",
+    sq: ["#0F2215", "#0D4A22", "#137A35", "#1E9E48", "#4AD66D"],
+    accent: "#4AD66D", glow: "#D6FFE0",
   },
 };
 
