@@ -1,8 +1,12 @@
-<img src="assets/hero.svg" width="100%" alt="Anass Afifi — Développeur web full-stack junior, Casablanca">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light.svg">
+  <img src="assets/dark.svg" width="100%" alt="Anass Afifi : développeur web full-stack junior à Casablanca. Stack : JavaScript, TypeScript, React, Next.js, Three.js, Laravel, PHP, Python, PostgreSQL, MySQL, MongoDB.">
+</picture>
 
 <p align="center">
-  <a href="mailto:anasafifi7@gmail.com"><img src="https://img.shields.io/badge/Email-anasafifi7@gmail.com-B71C1C?style=for-the-badge&labelColor=1A0606&logoColor=FDECEA&logo=gmail" alt="Email"></a>
-  <a href="https://github.com/anassafifi"><img src="https://img.shields.io/badge/GitHub-anassafifi-B71C1C?style=for-the-badge&labelColor=1A0606&logoColor=FDECEA&logo=github" alt="GitHub"></a>
+  <a href="mailto:anasafifi7@gmail.com"><img src="https://img.shields.io/badge/Email-anasafifi7@gmail.com-7C3AED?style=for-the-badge&labelColor=050816&logoColor=E5E7EB&logo=gmail" alt="Email"></a>
+  <a href="https://github.com/sanchiiiiiiiiiiiiiiiiiiiii"><img src="https://img.shields.io/badge/GitHub-sanchiiiiiiiiiiiiiiiiiiiii-7C3AED?style=for-the-badge&labelColor=050816&logoColor=E5E7EB&logo=github" alt="GitHub"></a>
 </p>
 
 ---
@@ -33,20 +37,28 @@ Plateforme web full-stack, en cours de développement.
 | Tests & outils | Playwright · Git · GitHub |
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-B71C1C?style=flat-square&logo=html5&logoColor=FDECEA" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-B71C1C?style=flat-square&logo=css3&logoColor=FDECEA" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-B71C1C?style=flat-square&logo=javascript&logoColor=FDECEA" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-B71C1C?style=flat-square&logo=typescript&logoColor=FDECEA" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-B71C1C?style=flat-square&logo=react&logoColor=FDECEA" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-B71C1C?style=flat-square&logo=nextdotjs&logoColor=FDECEA" alt="Next.js">
-  <img src="https://img.shields.io/badge/Laravel-B71C1C?style=flat-square&logo=laravel&logoColor=FDECEA" alt="Laravel">
-  <img src="https://img.shields.io/badge/PHP-B71C1C?style=flat-square&logo=php&logoColor=FDECEA" alt="PHP">
-  <img src="https://img.shields.io/badge/Python-B71C1C?style=flat-square&logo=python&logoColor=FDECEA" alt="Python">
-  <img src="https://img.shields.io/badge/PostgreSQL-B71C1C?style=flat-square&logo=postgresql&logoColor=FDECEA" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MySQL-B71C1C?style=flat-square&logo=mysql&logoColor=FDECEA" alt="MySQL">
-  <img src="https://img.shields.io/badge/MongoDB-B71C1C?style=flat-square&logo=mongodb&logoColor=FDECEA" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Playwright-B71C1C?style=flat-square&logo=playwright&logoColor=FDECEA" alt="Playwright">
-  <img src="https://img.shields.io/badge/Git-B71C1C?style=flat-square&logo=git&logoColor=FDECEA" alt="Git">
+  <img src="https://img.shields.io/badge/HTML5-0B1120?style=flat-square&logo=html5&logoColor=22D3EE" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-0B1120?style=flat-square&logo=css3&logoColor=22D3EE" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-0B1120?style=flat-square&logo=javascript&logoColor=22D3EE" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-0B1120?style=flat-square&logo=typescript&logoColor=22D3EE" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react&logoColor=22D3EE" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-0B1120?style=flat-square&logo=nextdotjs&logoColor=22D3EE" alt="Next.js">
+  <img src="https://img.shields.io/badge/Laravel-0B1120?style=flat-square&logo=laravel&logoColor=22D3EE" alt="Laravel">
+  <img src="https://img.shields.io/badge/PHP-0B1120?style=flat-square&logo=php&logoColor=22D3EE" alt="PHP">
+  <img src="https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1120?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-0B1120?style=flat-square&logo=mysql&logoColor=22D3EE" alt="MySQL">
+  <img src="https://img.shields.io/badge/MongoDB-0B1120?style=flat-square&logo=mongodb&logoColor=22D3EE" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Playwright-0B1120?style=flat-square&logo=playwright&logoColor=22D3EE" alt="Playwright">
+  <img src="https://img.shields.io/badge/Git-0B1120?style=flat-square&logo=git&logoColor=22D3EE" alt="Git">
+</p>
+
+## 📈 Activité GitHub
+
+<img src="dist/github-jet.svg" width="100%" alt="Un jet survole mon vrai calendrier de contributions GitHub et vise mes journées les plus actives. Mis à jour chaque jour.">
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sanchiiiiiiiiiiiiiiiiiiiii&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=050816&title_color=22D3EE&text_color=E5E7EB&icon_color=7C3AED&custom_title=GitHub%20en%20bref" width="420" alt="Statistiques GitHub : étoiles, commits, pull requests et issues">
 </p>
 
 ## 🌍 Langues
